@@ -1,6 +1,3 @@
-Welcome to the Machine-Learning-Laboratory-21AIL66- wiki!
-Here is a simplified list of viva questions and answers based on Tom Mitchell's "Machine Learning" (1st Edition, McGraw Hill Education, 2017):
-
 ### Viva Questions
 
 1. **What is machine learning?**
